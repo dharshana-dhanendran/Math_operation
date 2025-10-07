@@ -8,6 +8,9 @@ elif ch == 2:
     print("Difference =", a - b)
 elif ch == 3:
     print("Product =", a * b)
+elif ch==4:
+    print("Quotient =", a / b)
 else:
-    print("Invalid choice")
+    print("Invalid Choice")
+
 
